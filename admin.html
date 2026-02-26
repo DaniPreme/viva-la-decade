@@ -1,0 +1,13 @@
+<h1>Admin Panel</h1>
+<button onclick="load()">Load Event Data</button>
+
+<pre id="data"></pre>
+
+<script>
+async function load(){
+let res = await fetch("/admin")
+let data = await res.json()
+document.getElementById("data").innerText =
+JSON.stringify(data,null,2)
+}
+</script>

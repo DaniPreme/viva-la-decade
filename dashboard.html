@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Your Events</h2>
+
+<div class="card">
+<h3>Dinner</h3>
+<button onclick="join('dinner')">Reserve Spot</button>
+</div>
+
+<div class="card">
+<h3>ATV</h3>
+<button onclick="join('atv')">Join</button>
+</div>
+
+<div class="card">
+<h3>MJ Live</h3>
+<button onclick="join('mj')">Join</button>
+</div>
+
+<div class="card">
+<h3>Comedy Show</h3>
+<button onclick="join('comedy')">Join</button>
+</div>
+
+<h3>Miami Carnival</h3>
+
+<div class="card">
+<button onclick="join('jouvert')">J'ouvert</button>
+<button onclick="join('carnival')">Carnival</button>
+</div>
+
+</div>
+
+<script>
+async function join(event){
+await fetch("/join/"+event)
+alert("Reservation Saved")
+}
+</script>
+
+</body>
+</html>
